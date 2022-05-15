@@ -4,6 +4,8 @@
 
 | SI.No.| Name of  the students | contact number | hobbies | branch | photo |
 |-------| --------------------- | -------------- | ------- | ------ | ----- |
-|1.|shreya annaso hegade | 7022722850 | crafts,art | CSE |<img scr="https://user-images.githubusercontent.com/105410063/168472486-1b9621bd-426f-4f0c-9249-ad06b84d03c3.jpg" width="150" height="150">|
+|1.|shreya annaso hegade | 7022722850 | crafts,art | CSE |
+![photo](https://user-images.githubusercontent.com/105410063/168472674-77195dc4-7161-40d7-9560-2bf7b4ab3947.jpg)
+|
 |2.|shivakumar | 7338588629 | playing cricket,watching movies | EEE
 |3.|sharwari manoj kale | 8792125834 |  | ECE |
