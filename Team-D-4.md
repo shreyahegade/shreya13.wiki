@@ -2,6 +2,8 @@
 ## team leader prof.ramesh katti
 ### read statement
 
-| SI.No.| Name of  the students | contact number |
-|-------| --------------------------- | -------------- |
+| SI.No.| Name of  the students | contact number | branch | photo |
+|-------| --------------------- | -------------- | ------ | ----- |
 |1.|shreya annaso hegade | 7022722850 |
+|2.|shivakumar | 
+|3.|sharwari manoj kale | 8792125834 |
