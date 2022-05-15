@@ -1,4 +1,4 @@
-# Welcome to the groupd-4 wiki!
+# Welcome to the group D-4 wiki!
 ## team leader prof.ramesh katti
 ### read statement
 
